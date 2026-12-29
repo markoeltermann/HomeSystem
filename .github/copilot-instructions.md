@@ -3,6 +3,10 @@
 - Avoid shortening variable names unless they are commonly accepted abbreviations (e.g., `i` for index). For example, avoid `consVal` and prefer `consumptionValue`.
 - Avoid fully qualified type names in code; add `using` directives at the top of the file instead.
 
+### Umbrella documentation
+- docs/business.md - provides a high level overview of the business concepts.
+- docs/architecture.md - provides a high level overview of the system's architecture.
+
 ### Sidecar Specification Rule
 - **Pattern:** For any file `{Name}.cs`, look for a sibling file `{Name}.spec.md`.
 - **Pre-condition:** Before editing `{Name}.cs`, read `{Name}.spec.md` to understand the business logic and constraints.
