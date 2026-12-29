@@ -326,12 +326,6 @@ public class HeatPumpScheduleRunner(
         }
     }
 
-    private static DevicePoint GetPointByType(Device device, string type)
-    {
-        return device.DevicePoints.FirstOrDefault(x => x.Type == type)
-            ?? throw new InvalidOperationException($"Device point of type '{type}' not found for device id {device.Id}.");
-    }
-
     private static DevicePoint GetPointByType(ICollection<DevicePoint> devicePoints, string type)
     {
         return devicePoints.FirstOrDefault(x => x.Type == type)
