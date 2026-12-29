@@ -132,7 +132,7 @@ public class HeatPumpScheduleRunner(
         {
             heatingDegreeMinutes.NewValue = -60;
         }
-        else if (outdoorTemperature >= 0 && heatingDegreeMinutes.CurrentValue < -80)
+        else if (outdoorTemperature >= -4 && heatingDegreeMinutes.CurrentValue < -80)
         {
             heatingDegreeMinutes.NewValue = -60;
         }
